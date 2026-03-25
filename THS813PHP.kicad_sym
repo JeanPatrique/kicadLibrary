@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_QFP:Texas_PHP0048E_HTQFP-48-1EP_7x7mm_P0.5mm_EP6.5x6.5mm_Mask3.62x3.62mm"
+		(property "Footprint" "Package_QFP:Texas_PHP0048E_HTQFP-48-1EP_7x7mm_P0.5mm_EP6.5x6.5mm_Mask3.62x3.62mm_ThermalVias"
 			(at 19.05 -70.79 0)
 			(effects
 				(font
